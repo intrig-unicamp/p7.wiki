@@ -4,7 +4,7 @@ After setting the topology generation script, we can run the file to create the 
 
 ```console
 # cd /home/user/p7
-# python main.py
+# python3 main.py
 ```
 
 Now, we need to set the files in the correct location.
