@@ -1,10 +1,10 @@
 ## P7 configuration
 
-The user needs to define the topology and links configuration. It is possible to define all the network elements that will be emulated with the corresponding parameters.
+The user needs to define the topology and link configuration. It is possible to define all the network elements that will be emulated with the corresponding parameters.
 
 The topology generation template is defined in `main.py` . Using this script, are generated the necessary files of P7.
 
-![](https://github.com/ecwolf/p7_rnp/blob/main/fig/generated_files.png)
+![](https://github.com/intrig-unicamp/p7/blob/main/fig/generated_files.png)
 
 The output of the topology generation script is composed of three files:
 
@@ -18,7 +18,7 @@ The output of the topology generation script is composed of three files:
   * This file contains the information of the P4 tables that will be configured.
 
 ## Topology Generation
-The [`main.py`](https://github.com/ecwolf/p7_rnp/blob/main/main.py) file allows the user to specify a customized topology.
+The [`main.py`](https://github.com/intrig-unicamp/p7/blob/main/main.py) file allows the user to specify a customized topology.
 See the available commands/parameters to customize the network topology:
 
 First, we need to initialize the generator object:
@@ -40,7 +40,7 @@ generate_p7.addrec_port(68)
 
 With *addswitch*, we can define the number of internal devices that we will emulate. This item is not mandatory. If we do not define any switch, the emulated network will represent a link.
 
-![](https://github.com/ecwolf/p7_rnp/blob/main/fig/simple_topology.png)
+![](https://github.com/intrig-unicamp/p7/blob/main/fig/simple_topology.png)
 
 ```python
 generate_p7.addswitch("sw1")
@@ -93,9 +93,9 @@ Here is an example of a single link (no switch) definition:
 generate_p7.addlink("h1","h2", 100000000000, 0, 5)
 ```
 
-In parallel of the P7 processing, it is possible to define VLANS that are not processing by P7 and are directly forwarder.
+In parallel with the P7 processing, it is possible to define VLANS that are not processed by P7 and are directly forwarder.
 
-Using addvlan_port and a similar structure of addhost  we define additional VLAN.
+Using addvlan_port and a similar structure of addhost we define additional VLAN.
 
 ```python
 addvlan_port(port,D_P,speed_bps,AU,FEC)
@@ -114,7 +114,7 @@ generate_p7.addvlan_port(7, 180, 100000000000, "False", "False")
 generate_p7.addvlan_port(16, 0, 100000000000, "False", "False")
 ```
 
-In addition of addind a VLAN port, it is necessary to ad the VLAN link:
+In addition of adding a VLAN port, it is necessary to ad the VLAN link:
 
 ```python
 addvlan_link(D_P1, D_P2, vlan)
