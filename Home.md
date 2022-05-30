@@ -24,6 +24,5 @@ Fabricio E Rodriguez Cesen (frodri@dca.fee.unicamp.br)
 Marcos Felipe Schwarz  
 Francisco Germano Vogt (franciscogermanovogt@gmail.com) 
 
-
 Ariel Góes De Castro (arielgoesdecastro@gmail.com)  
 Christian Rodolfo Esteve Rothenberg  
