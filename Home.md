@@ -22,6 +22,6 @@ The emulation of the network link characteristics includes simple metrics (e.g.,
 ## Team
 Fabricio E Rodriguez Cesen (frodri@dca.fee.unicamp.br)  
 Marcos Felipe Schwarz  
-Francisco Germano Vogt (franciscogermanovogt@gmail.com) 
+Francisco Germano Vogt (franciscogermanovogt@gmail.com)
 Ariel Góes De Castro (arielgoesdecastro@gmail.com)  
 Christian Rodolfo Esteve Rothenberg  
