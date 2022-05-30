@@ -20,6 +20,8 @@ The emulation of the network link characteristics includes simple metrics (e.g.,
 | Bandwidth [bps]   | Rate limit TNA TM feature Port configuration and mapping                                                                                                 |
 
 ## Team
-Fabricio E Rodriguez Cesen (frodri@dca.fee.unicamp.br)\
-Marcos Felipe Schwarz \
-Christian Rodolfo Esteve Rothenberg
+Fabricio E Rodriguez Cesen (frodri@dca.fee.unicamp.br)  
+Marcos Felipe Schwarz  
+Francisco Germano Vogt
+Ariel Góes De Castro (arielgoesdecastro@gmail.com)
+Christian Rodolfo Esteve Rothenberg  
