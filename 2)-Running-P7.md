@@ -1,3 +1,6 @@
+# About
+After setting up your topology, we need to actually run P7. In this page, you will find the steps needed to run your experiments.
+
 ## Running P7
 
 After setting the topology generation script, we can run the file to create the necessary P7 files.
