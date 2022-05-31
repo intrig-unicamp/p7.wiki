@@ -19,11 +19,6 @@ The emulation of the network link characteristics includes simple metrics (e.g.,
 | Re-ordering       | TNA TM features Targeted probabilistic packet (ID) recirculation within a flow                                                                           |
 | Bandwidth [bps]   | Rate limit TNA TM feature Port configuration and mapping                                                                                                 |
 
-## Demo
-In this [link](https://www.youtube.com/watch?v=MszZV4cpR3s), there is a brief demonstration on how P7 works presented on (`2022 P4 Workshop`)
-![2022-p4-workshop](https://user-images.githubusercontent.com/35307478/171236676-184d9ad8-6387-4038-9210-85568afd268f.png)https://www.youtube.com/watch?v=MszZV4cpR3s
-
-
 ## Team
 Fabricio E. Rodriguez Cesen (frodri@dca.fee.unicamp.br)  
 Marcos Felipe Schwarz  
