@@ -16,8 +16,8 @@ def generate_graph(self):
 	gen_topo(self.tableEnt_dijkstra)
 ```
 
-With that list, we treat our input, create a graph object `g = nx.Graph()` [(`gen_topo`)](https://github.com/intrig-unicamp/p7/blob/main/src/gen_topo.py) and, as output, we generate our topology image. (See the example below).
-![topo_example](https://user-images.githubusercontent.com/35307478/171218821-ca4efa1c-159d-4ac8-b62d-bed1a92ef375.png)
+With that list, we treat our input, create a graph object `g = nx.Graph()` [(`gen_topo`)](https://github.com/intrig-unicamp/p7/blob/main/src/gen_topo.py) and, as output, we generate our topology image. (See the example below).  
+![topo_example](https://user-images.githubusercontent.com/35307478/171218821-ca4efa1c-159d-4ac8-b62d-bed1a92ef375.png)  
 
-**Note: The spatial position of the objects (nodes, links, hosts) is set automatiically. You may experience different positiong which time the code is run.
+**Note: The spatial position of the objects (nodes, links, hosts) is set automatiically. You may experience different positiong which time the code is run.**
 
