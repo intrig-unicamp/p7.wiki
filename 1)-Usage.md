@@ -1,5 +1,7 @@
-## P7 configuration
+# About
+In this page, you will find a detailed explanation about how the P7 configuration files are defined and how to use the methods/parameters to set a customized topology for your testbed.
 
+## P7 configuration
 The user needs to define the topology and link configuration. It is possible to define all the network elements that will be emulated with the corresponding parameters.
 
 The topology generation template is defined in `main.py` . Using this script, are generated the necessary files of P7.
