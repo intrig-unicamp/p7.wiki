@@ -13,7 +13,7 @@ The emulation of the network link characteristics includes simple metrics (e.g.,
 | Feature                   | Description                                                                             |
 |---------------------------|-----------------------------------------------------------------------------------------|
 | Link Connectivity         | Dijkstra algorithm to calculate the routes<br>Internal Recirculation + Temporary P7 Tag |
-| Latency [ms]              | Timestamp-based timer<br>Recirculation via internal pipe \| external lookback DAC       |
+| Latency [ms]              | Timestamp-based timer<br>Recirculation via internal pipe \| external jumper DAC       |
 | Jitter [ms]               | Random number generator to vary the latency<br>Lookup table with mathematical functions |
 | Packet loss               | Random generator for packet discard probability<br>Realistic definition of packet loss  |
 | Re-ordering               | TNA Traffic Management (TM) features<br>Per-packet probability based recirculation      |
@@ -24,4 +24,4 @@ Fabricio E. Rodriguez Cesen (frodri@dca.fee.unicamp.br)
 Marcos Felipe Schwarz  
 Francisco Germano Vogt (franciscogermanovogt@gmail.com)  
 Ariel Góes De Castro (arielgoesdecastro@gmail.com)  
-Christian Rodolfo Esteve Rothenberg  
+Christian Rodolfo Esteve Rothenberg [ https://www.dca.fee.unicamp.br/~chesteve/ ]  
