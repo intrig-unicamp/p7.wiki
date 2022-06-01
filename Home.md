@@ -10,15 +10,15 @@ The emulation of the network link characteristics includes simple metrics (e.g.,
 
 
 ## P7 Link characteristics and implementation approaches
-| Feature           | Description                                                                                                                                              |
-|-------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Link Connectivity | Jumper cabling with/without Vlan Tag Intern Recirculation + internal Tag                                                                                 |
-| Latency [ms]      | Using an internal timer TM + Pipelines recirculation                                                                                                     |
-| Jitter [ms]       | Hash to determine recirculation times Lookup table with mathematical functions                                                                           |
-| Packet loss       | Hash to determine the probability to discard packets Random function to determine the probability to discard packets Realistic definition of packet loss |
-| Re-ordering       | TNA TM features Targeted probabilistic packet (ID) recirculation within a flow                                                                           |
-| Bandwidth [bps]   | Rate limit TNA TM feature Port configuration and mapping                                                                                                 |
-
+| Feature                   | Description                                                                             |
+|---------------------------|-----------------------------------------------------------------------------------------|
+| Link Connectivity         | Dijkstra algorithm to calculate the routes<br>Internal Recirculation + Temporary P7 Tag |
+| Latency [ms]              | Timestamp-based timer<br>Recirculation via internal pipe \| external lookback DAC       |
+| Jitter [ms]               | Random number generator to vary the latency<br>Lookup table with mathematical functions |
+| Packet loss               | Random generator for packet discard probability<br>Realistic definition of packet loss  |
+| Re-ordering               | TNA Traffic Management (TM) features<br>Per-packet probability based recirculation      |
+| Bandwidth [bps]           | Rate limit TNA TM feature<br>Port configuration and mapping                             |
+| Background Traffic [bps]  | Tofino packet generation engine<br>Up to 100G per pipeline                              |
 ## Team
 Fabricio E. Rodriguez Cesen (frodri@dca.fee.unicamp.br)  
 Marcos Felipe Schwarz  
