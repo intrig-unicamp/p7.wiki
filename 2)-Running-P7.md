@@ -1,7 +1,37 @@
 # About
-After setting up your topology, we need to actually run P7. In this page, you will find the steps needed to run your experiments.
+After setting up your topology, we need to run P7. On this page, you will find the steps needed to run your experiments.
 
-## Running P7
+## Running P7 with (recommended)
+
+After setting the topology generation script, we can run the file to create the necessary P7 files.
+
+```console
+# cd /home/user/p7
+# python3 main.py
+```
+
+Now, we need to set the files in the correct location.
+
+```console
+# ./set_files.sh
+```
+In a different terminal, we can compile the P7 P4 code, the user P4 code, and run the switch.
+
+```console
+# ../tools/p4_build.sh /home/user/p7/p4src/p7calc_mod.p4
+# ../tools/p4_build.sh /home/user/p7/p4src/p7_default.p4
+# ./run_switchd.sh -p p7_default p7calc_mod -c /home/user/p7/p4src/multiprogram_custom_bfrt.conf
+```
+
+Having the switch running, we can configure the ports and the tables.
+
+```console
+# bfshell -b ~/user/p7/files/bfrt.py
+# bfshell -f ~/user/p7/files/ports_config.txt -i
+```
+With everything set, we can start testing the network.
+
+## Running P7 with Stratum (old method)
 
 After setting the topology generation script, we can run the file to create the necessary P7 files.
 
@@ -35,4 +65,4 @@ Having all the files ready, we can start the p4runtime to send the P4 code and t
 # ./p4rt/start_p4runtime.sh
 ```
 
-With all set, we can start testing the network.
+With everything set, we can start testing the network.
